@@ -10,7 +10,7 @@ pub struct RebuilderdClient {
 }
 
 impl RebuilderdClient {
-    /// New client for `base_url` (e.g. `https://reproducible.archlinux.org`).
+    /// New client for `base_url` (e.g. `https://reproducible.mirror.sigmaos.org`).
     pub fn new(base_url: impl Into<String>) -> Result<Self, WebsiteError> {
         Ok(Self {
             client: reqwest::blocking::Client::builder()

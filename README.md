@@ -1,6 +1,6 @@
 # SigmaOS-rebuilderd-website
 
-SigmaOS rebuilderd-website component (Arch Linux inspired)
+SigmaOS rebuilderd-website component (SigmaOS inspired)
 
 - **Category:** DevOps
 - **Engine:** build_ci

@@ -3,7 +3,7 @@ name = "SigmaOS-rebuilderd-website"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS rebuilderd-website component (Arch Linux inspired)"
+description = "SigmaOS rebuilderd-website component (SigmaOS inspired)"
 upstream = ["https://github.com/archlinux/rebuilderd-website"]
 
 [contract]
