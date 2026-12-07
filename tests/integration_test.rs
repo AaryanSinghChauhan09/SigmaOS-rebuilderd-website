@@ -1,23 +1,48 @@
 //! Integration tests for sigmaos-rebuilderd-website.
 
-use rebuilderd_website::{BuildStatus, BuilderStatus, fleet_stats, package_stats, RebuilderdData};
 use rebuilderd_website::model::{Builder, PackageBuild};
+use rebuilderd_website::{fleet_stats, package_stats, BuildStatus, BuilderStatus, RebuilderdData};
 
 fn sample() -> RebuilderdData {
     RebuilderdData {
-        builders: vec![Builder { name: "b1".into(), host_arch: "x86_64".into(), packages: 50, status: "online".into() }],
+        builders: vec![Builder {
+            name: "b1".into(),
+            host_arch: "x86_64".into(),
+            packages: 50,
+            status: "online".into(),
+        }],
         packages: vec![
-            PackageBuild { pkgname: "linux".into(), pkgver: "6.1-1".into(), builder: "b1".into(), status: "good".into() },
-            PackageBuild { pkgname: "firefox".into(), pkgver: "120-1".into(), builder: "b1".into(), status: "bad".into() },
+            PackageBuild {
+                pkgname: "linux".into(),
+                pkgver: "6.1-1".into(),
+                builder: "b1".into(),
+                status: "good".into(),
+            },
+            PackageBuild {
+                pkgname: "firefox".into(),
+                pkgver: "120-1".into(),
+                builder: "b1".into(),
+                status: "bad".into(),
+            },
         ],
     }
 }
 
 #[test]
 fn test_status_normalization() {
-    let b = Builder { name: "x".into(), host_arch: String::new(), packages: 0, status: "online".into() };
+    let b = Builder {
+        name: "x".into(),
+        host_arch: String::new(),
+        packages: 0,
+        status: "online".into(),
+    };
     assert_eq!(b.status(), BuilderStatus::Online);
-    let p = PackageBuild { pkgname: "x".into(), pkgver: "1".into(), builder: "b".into(), status: "good".into() };
+    let p = PackageBuild {
+        pkgname: "x".into(),
+        pkgver: "1".into(),
+        builder: "b".into(),
+        status: "good".into(),
+    };
     assert_eq!(p.status(), BuildStatus::Good);
 }
 

@@ -108,13 +108,38 @@ mod tests {
     fn data() -> RebuilderdData {
         RebuilderdData {
             builders: vec![
-                Builder { name: "b1".into(), host_arch: "x86_64".into(), packages: 100, status: "online".into() },
-                Builder { name: "b2".into(), host_arch: "x86_64".into(), packages: 100, status: "offline".into() },
+                Builder {
+                    name: "b1".into(),
+                    host_arch: "x86_64".into(),
+                    packages: 100,
+                    status: "online".into(),
+                },
+                Builder {
+                    name: "b2".into(),
+                    host_arch: "x86_64".into(),
+                    packages: 100,
+                    status: "offline".into(),
+                },
             ],
             packages: vec![
-                PackageBuild { pkgname: "a".into(), pkgver: "1".into(), builder: "b1".into(), status: "good".into() },
-                PackageBuild { pkgname: "a".into(), pkgver: "1".into(), builder: "b2".into(), status: "bad".into() },
-                PackageBuild { pkgname: "b".into(), pkgver: "2".into(), builder: "b1".into(), status: "good".into() },
+                PackageBuild {
+                    pkgname: "a".into(),
+                    pkgver: "1".into(),
+                    builder: "b1".into(),
+                    status: "good".into(),
+                },
+                PackageBuild {
+                    pkgname: "a".into(),
+                    pkgver: "1".into(),
+                    builder: "b2".into(),
+                    status: "bad".into(),
+                },
+                PackageBuild {
+                    pkgname: "b".into(),
+                    pkgver: "2".into(),
+                    builder: "b1".into(),
+                    status: "good".into(),
+                },
             ],
         }
     }

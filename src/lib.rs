@@ -18,7 +18,7 @@ pub mod model;
 pub mod stats;
 
 pub use api::RebuilderdClient;
-pub use model::{BUILDER_ENDPOINT, PACKAGE_ENDPOINT};
 pub use error::WebsiteError;
-pub use model::{Builder, BuilderStatus, BuildStatus, PackageBuild, RebuilderdData};
-pub use stats::{FleetStats, fleet_stats, package_stats};
+pub use model::{BuildStatus, Builder, BuilderStatus, PackageBuild, RebuilderdData};
+pub use model::{BUILDER_ENDPOINT, PACKAGE_ENDPOINT};
+pub use stats::{fleet_stats, package_stats, FleetStats};
