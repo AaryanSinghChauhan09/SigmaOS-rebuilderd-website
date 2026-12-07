@@ -7,6 +7,7 @@ use serde::Deserialize;
 
 /// Endpoint paths on the rebuilderd host.
 pub const BUILDER_ENDPOINT: &str = "/api/v1/builders";
+/// Package build-results endpoint.
 pub const PACKAGE_ENDPOINT: &str = "/api/v1/packages";
 
 /// Builder build status.
