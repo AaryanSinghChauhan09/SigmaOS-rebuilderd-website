@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rebuilderd-website-maintenance
-description: Maintain SigmaOS-rebuilderd-website (system): SigmaOS rebuilderd-website component (SigmaOS inspired)
+description: "Maintain SigmaOS-rebuilderd-website (system): SigmaOS rebuilderd-website component (SigmaOS inspired)"
 ---
 
 # SigmaOS-rebuilderd-website Maintenance & Parity Skill
