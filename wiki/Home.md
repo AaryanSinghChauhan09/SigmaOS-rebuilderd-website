@@ -1,6 +1,6 @@
 # SigmaOS-rebuilderd-website
 
-SigmaOS rebuilderd-website component (SigmaOS inspired)
+Error types for the rebuilderd-website component.
 
 ## Overview
 
