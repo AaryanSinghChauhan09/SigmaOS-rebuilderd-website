@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS rebuilderd-website component (SigmaOS inspired)
+- **Description:** Rust implementation of `archlinux/rebuilderd-website`: the status page
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-rebuilderd-website` · Version `0.1.0` · Kind `build_ci` · Category `DevOps`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
