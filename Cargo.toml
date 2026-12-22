@@ -3,7 +3,7 @@ name = "SigmaOS-rebuilderd-website"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS rebuilderd_website component"
+description = "Rust implementation of `archlinux/rebuilderd-website`: the status page"
 
 [lib]
 name = "rebuilderd_website"
