@@ -4,7 +4,7 @@ SigmaOS rebuilderd-website component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** rebuilderd-api-client, fleet-stats, package-status-agg
+- **Provides:** `rebuilderd-api-client`, `fleet-stats`, `package-status-agg`
 - **Maturity:** Implemented
 - **Language:** rust
 
