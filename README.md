@@ -1,6 +1,6 @@
 # SigmaOS-rebuilderd-website
 
-- **Description:** Error types for the rebuilderd-website component
+- **Description:** Rust implementation of `archlinux/rebuilderd-website`: the status page
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 5 source file(s), ~352 non-empty LOC
 - **Tests:** `tests/` present
