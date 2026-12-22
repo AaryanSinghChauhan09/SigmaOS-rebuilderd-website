@@ -4,7 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Rust implementation of `archlinux/rebuilderd-website`: the status page"
-upstream = ["https://github.com/archlinux/rebuilderd-website"]
+upstream = ["https://gitlab.archlinux.org/rebuilderd/website"]
 
 [contract]
 provides = ["rebuilderd-api-client", "fleet-stats", "package-status-agg"]
