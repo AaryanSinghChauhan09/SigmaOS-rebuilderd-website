@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Rust implementation of `archlinux/rebuilderd-website`: the status page"
+license = "GPL-3.0-or-later"
 upstream = ["https://gitlab.archlinux.org/rebuilderd/website"]
 
 [contract]
